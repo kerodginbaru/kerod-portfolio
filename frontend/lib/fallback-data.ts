@@ -47,8 +47,8 @@ export const siteSettings: SiteSettings = {
 };
 
 export const socialLinks: SocialLink[] = [
-  { id: 1, platform: "GitHub", url: "https://github.com/", icon: "github", sort_order: 1 },
-  { id: 2, platform: "LinkedIn", url: "https://linkedin.com/", icon: "linkedin", sort_order: 2 },
+  { id: 1, platform: "GitHub", url: "https://github.com/kerodginbaru", icon: "github", sort_order: 1 },
+  { id: 2, platform: "LinkedIn", url: "https://www.linkedin.com/in/kerod-ginbaru-203528412/", icon: "linkedin", sort_order: 2 },
   { id: 3, platform: "WhatsApp", url: "https://wa.me/251965201930", icon: "message-circle", sort_order: 3 },
   { id: 4, platform: "Email", url: "mailto:kerodhope@gmail.com", icon: "mail", sort_order: 4 },
 ];
