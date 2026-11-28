@@ -1,7 +1,5 @@
-// Fallback data so the frontend is fully developable before the Laravel
-// API is wired up. Every value here reflects real information from the
-// brief — no fabricated clients, metrics, or testimonials. Swap this out
-// once GET /api/* is live; see lib/api.ts.
+// Static data for the frontend-only portfolio. Every value reflects real
+// information from the brief; testimonials remain empty until they exist.
 
 import type {
   Project,

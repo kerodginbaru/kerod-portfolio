@@ -12,11 +12,9 @@ npm install
 cp .env.example .env.local
 ```
 
-Set `NEXT_PUBLIC_API_URL` to the Laravel API's base URL including `/api`
-(e.g. `http://localhost:8000/api`). If it's left empty, or the backend is
-unreachable, every page transparently falls back to the demo data in
-`lib/fallback-data.ts` — built entirely from Kerod's real projects, so the
-site is fully browsable before the backend is deployed.
+This is a frontend-only portfolio. Content is stored in
+`lib/fallback-data.ts`, and the contact form opens the visitor's email app.
+No API server or environment variable is required.
 
 ```bash
 npm run dev
@@ -50,8 +48,9 @@ app/
   projects/[slug]/page.tsx    — project case study
   sitemap.ts, robots.ts
 components/                   — all UI split into focused, reusable pieces
-lib/api.ts                    — typed fetch client with fallback-data.ts backup
-types/index.ts                 — shared types mirroring the Laravel API resources
+lib/api.ts                    — static frontend data access
+lib/fallback-data.ts          — portfolio content
+types/index.ts                 — shared frontend types
 ```
 
 ## Verified
@@ -68,5 +67,5 @@ npm run build
 npm start
 ```
 
-Set `NEXT_PUBLIC_API_URL` and `NEXT_PUBLIC_SITE_URL` as environment
-variables in your hosting provider.
+Set `NEXT_PUBLIC_SITE_URL` as an optional environment variable in your
+hosting provider.
